@@ -2,6 +2,14 @@
   "_comment": "Original Ubuntu Markets journal entries. Public app feeds are merged automatically by scripts/build-blog.mjs.",
   "posts": [
     {
+      "app": "ile-ubuntu",
+      "title": "Meet the Founders: Ile Ubuntu Learning Portraits",
+      "excerpt": "Watch Hodari and Shylah introduce Learning Portraits. Knowledge lives in the village. AI organizes the evidence; educators make the call.",
+      "url": "https://ubuntu-markets.org/blog/ile-ubuntu/learning-portraits-founders.html",
+      "published": "2026-12-06",
+      "cta": "Watch the 36-second introduction →"
+    },
+    {
       "app": "kindred",
       "title": "Reunion Planning for Church and Community Groups: Your Questions, Answered",
       "excerpt": "Answers the questions church councils, fraternities, and community organizers ask before their next gathering: how to invite a whole congregation, collect RSVPs, coordinate volunteers, and keep member details private. Frames heyKindred as the invitation-only workspace behind the event.",
