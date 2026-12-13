@@ -330,6 +330,7 @@
      Uses the site's own tokens (--deep, --gold, --cream) so the band reads as part
      of Ubuntu Markets. The gold top rule is the campaign's signature and is the same
      on legacytable.app and heykindred.org, so the band is recognisable across all three. */
+  .ktr-band[hidden] { display: none; }
   .ktr-band {
     --ktr-ink-2: #16162A;
     position: relative; isolation: isolate;
@@ -634,7 +635,7 @@
      truth that legacytable.app and heykindred.org also read. Edit that file, not
      this markup. The markup below is the fallback shown if the fetch fails.
      To remove the band from every site: set "visible": false in that JSON. -->
-<section class="ktr-band reveal" id="ktr-band" aria-labelledby="ktr-heading">
+<section class="ktr-band reveal" id="ktr-band" aria-labelledby="ktr-heading" hidden>
   <div class="ktr-inner">
     <p class="ktr-eyebrow"><span class="ktr-dot" aria-hidden="true"></span><span id="ktr-eyebrow-text">Now live · Open worldwide</span></p>
     <h2 id="ktr-heading" class="ktr-name">Keep The Record</h2>
@@ -1199,6 +1200,7 @@
     .then(function(c){
       if (!c || typeof c.visible !== 'boolean') return;
       if (!c.visible) { band.hidden = true; return; }
+      band.hidden = false;
 
       var left = daysTo(c.endDate);
       var open = c.status === 'live' && left >= 0;
